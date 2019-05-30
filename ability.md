@@ -1,34 +1,19 @@
 | Field  |
 | ------------- |
-| [Home](https://github.com/Elarose/Trialwiki/wiki)  |
-| [Gime](#home)  |
-asasd
-asd
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-d
-Home
+| [AbilityID](#abilityid)  |
+| [KeyName](#keyname)  |
+| [Name](#name)  |
+| [InternalID](#internalid)  |
+| [Description](#description)  |
+| [IconID](#iconid)  |
+| [Implementation](#implementation)  |
+| [LastTimeRowUpdated](#lasttimerowupdated)  |
+
+# AbilityID 
+# KeyName
+# Name
+# InternalID
+# Description
+# IconID
+# Implementation
+# LastTimeRowUpdated
