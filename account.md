@@ -25,12 +25,12 @@ The account login password encoded in MD5
 # CreationDate
 The date and time the account was created
 # LastLogin
-The date and time the account was last logged into
+The date and time the account was last logged onto
 # Realm
-The realm of the account
+The realm faction of the account
 
 
-| Realm#  | Realm Type |
+| Realm#  | Faction |
 | ------------- | ----------- |
 | 1 | Albion |
 | 2 | Midgard |
@@ -60,7 +60,7 @@ The last client version used to login to this account
 # Language
 The player language for this account
 # IsMuted
-The account mute setting for this account
+The mute setting for this account which flags if the player can talk in public channels
 
 | Id#  | Status |
 | ---- | ------ |
