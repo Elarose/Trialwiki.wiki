@@ -47,10 +47,10 @@ The account privilege level.
 | 3 | Admin |
 
 # Status
-The status of this account <TODO>
+The status of this account TODO
 
 # Mail
-The account email address <TODO>
+The account email address TODO
 
 # LastLoginIP
 The IP the account was last logged in from
@@ -70,4 +70,4 @@ The account mute setting for this account
 # LastTimeRowUpdated
 The last time this database row was updated
 # Account_ID
-Auto generated number? <TODO>
+Auto generated number? TODO
