@@ -1,4 +1,4 @@
-# This table contains the drop information of mobs
+This table contains the drop information of mobs
 
 
 | Field  |
