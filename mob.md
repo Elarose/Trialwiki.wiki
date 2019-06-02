@@ -1,4 +1,4 @@
-# This table contains spawned mob information
+This table contains spawned mob information
 
 
 | Field  |
