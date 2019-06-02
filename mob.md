@@ -299,7 +299,7 @@ The type of mob
 TODO
 # Brain
 
-TODO
+TODO  
 | ClassType  | Description|
 | ------------- | ----------- |
 | DOL.AI.Brain.StandardMobBrain | ? |
