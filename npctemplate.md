@@ -22,6 +22,7 @@
 | [MeleeDamageType](#meleedamagetype)  |
 | [ParryChance](#parrychance)  |
 | [EvadeChance](#evadechance)  |
+| [BlockChance](#blockchance)  |
 | [LeftHandSwingChance](#lefthandswingchance)  |
 | [Spells](#spells)  |
 | [Styles](#styles)  |
@@ -235,6 +236,7 @@ The type of melee damage a mob will use
 
 # ParryChance
 # EvadeChance
+# BlockChance
 # LeftHandSwingChance
 # Spells
 # Styles
