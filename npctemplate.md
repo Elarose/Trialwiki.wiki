@@ -1,4 +1,4 @@
-# This table contains mob template information
+This table contains mob template information
 
 
 | Field  |
