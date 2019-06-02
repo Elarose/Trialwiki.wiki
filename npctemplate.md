@@ -242,7 +242,7 @@ The type of melee damage a mob will use
 
 # Strength
 How much strength stat the mob has, the base is 30
-# Constituion
+# Constitution
 How much constitution stat the mob has, the base is 30
 # Dexterity
 How much dexterity stat the mob has, the base is 30
@@ -273,7 +273,6 @@ Number representing Aggressiveness of the Mob/NPC, can be modified by Realm owne
 # Aggrorange
 Range from Mob/NPC at which Aggro Level is used to check if Mob/NPC will attack or not (The higher the Aggro Level, the higher the chances are of being attacked within Aggro Range)
 
-# Race
 # BodyType
 The type of mob
 
@@ -318,7 +317,7 @@ This is just a comment field
 
 # LastTimeRowUpdated
 The last time this database row was updated
-# NpcTemplateID
+# NpcTemplate_ID
 A unique guid strind/id for the template
 
 
