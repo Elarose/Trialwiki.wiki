@@ -1,4 +1,4 @@
-# This table contains loot template information
+# This table contains the drop information of mobs
 
 
 | Field  |
@@ -13,7 +13,7 @@
 # TemplateName
 The ItemTemplate
 # ItemTemplateID
-The Id_Nb name from [ItemTemplate](https://github.com/Elarose/Trialwiki/wiki/itemtemplate#Id_Nb)
+The Id_nb name from [ItemTemplate](https://github.com/Elarose/Trialwiki/wiki/itemtemplate#Id_nb)
 # Chance
 # Count
 # LastTimeRowUpdated
