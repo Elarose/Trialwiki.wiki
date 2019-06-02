@@ -210,7 +210,7 @@ The ModelID of the mob which can be split for randomized appearances
 The size of the mob which can be split for randomized heights
 # Strength
 How much strength stat the mob has, the base is 30
-# Constituion
+# Constitution
 How much constitution stat the mob has, the base is 30
 # Dexterity
 How much dexterity stat the mob has, the base is 30
