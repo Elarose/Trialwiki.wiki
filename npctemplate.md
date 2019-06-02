@@ -34,7 +34,6 @@
 | [Piety](#piety)  |
 | [Charisma](#charisma)  |
 | [Empathy](#empathy)  |
-| [Realm](#realm)  |
 | [Abilities](#abilities)  |
 | [AggroLevel](#aggrolevel)  |
 | [Aggrorange](#aggrorange)  |
