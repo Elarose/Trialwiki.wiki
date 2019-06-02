@@ -1,3 +1,10 @@
+Adding a teleporter to different areas is pretty easy.
+First go to the spot you want to be able to teleport too. and type /teleport add "Name on the teleporter list" "Guild name of teleporter npc"
+You can keep adding more teleport locations to the teleporter aslong as you include the same guild name.
+Then if you create a regular teleport npc with the guild name you wrote he will have the teleport option. Something like /mob create DOL.GS.SimpleTeleporter
+Then just target the mob and type /mob guild TheGuildNameYouChoose
+And then he should work as a teleporter for the locations you have added.
+
 Various GM/Admin commands:                                                                                                                                         
                                                                                                                                                                    
 Command Player:                                                                                                                                                    
