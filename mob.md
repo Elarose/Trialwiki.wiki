@@ -179,13 +179,19 @@ TODO
 # Name
 Mob name displayed in game which can be overridden by the name in the NPCTemplate but should be kept the same to prevent errors
 # Suffix
-TODO
+These fields are related to in game translation, here you can describe the language article to be used when something is written about your mob. Example, females mobs are “She”, wisps mobs are “It”, when mob name is beginning with a vowel you can switch between “a” and “an”, and there is a lot of these specificity in other languages...
+Unfortunately I have no clue how to use this field... Get in contact with Urza!
+
 # Guild
 The guild name the npc is in.
 # ExamineArticle
-TODO
+These fields are related to in game translation, here you can describe the language article to be used when something is written about your mob. Example, females mobs are “She”, wisps mobs are “It”, when mob name is beginning with a vowel you can switch between “a” and “an”, and there is a lot of these specificity in other languages...
+Unfortunately I have no clue how to use this field... Get in contact with Urza!
+
 # MessageArticle
-TODO
+These fields are related to in game translation, here you can describe the language article to be used when something is written about your mob. Example, females mobs are “She”, wisps mobs are “It”, when mob name is beginning with a vowel you can switch between “a” and “an”, and there is a lot of these specificity in other languages...
+Unfortunately I have no clue how to use this field... Get in contact with Urza!
+
 # X
 The global X coordinate of the mob within it's region. /gloc
 # Y
@@ -223,31 +229,139 @@ The level of the mob
 # Realm
 TODO
 # EquipmentTemplateID
-The items the mob wears and uses which can be added in EquipmentTemplateID
+The [NpcEquipment](https://github.com/Elarose/Trialwiki/wiki/npcequipment) of armor and weapons the mob uses
 # ItemsListTemplateID
 The [MerchantItem](https://github.com/Elarose/Trialwiki/wiki/merchantitem) Id of items the mob can sell
 # NPCTemplateID
+The [NPCTemplate](https://github.com/Elarose/Trialwiki/wiki/npctemplate) defining the mob
 # Race
+The [Race](https://github.com/Elarose/Trialwiki/wiki/race) of the mob
 # Flags
-# AggroLevel
-# Aggrorange
-# MeleeDamageType
-# RespawnInterval
-# FactionID
-# BodyType
-# HouseNumber
-# Brain
-# PathID
-# MaxDistance
-# OwnerID
-# RoamingRange
-# IsCloakHoodUp
-# Gender
-# PackageID
-# VisibleWeaponSlots
-# LastTimeRowUpdated
-# Mob_ID
+Flags which can be added together for multiple behaviors or used singly to add special mob functions
 
+| Flags | Description |
+| -------- | ------------- |
+| 1 | Ghost |
+| 2 | Stealthed |
+| 4 | Doesn't show name |
+| 8 | Cannot Target |
+| 16 | Friendly |
+| 32 | Flying |
+| 64 | Torch |
+| 128 | Statue |
+| 256 | Swimming |
+
+# AggroLevel
+Number representing Aggressiveness of the Mob/NPC, can be modified by Realm ownership and Faction relations
+
+| Values | Description |
+| -------- | ------------- |
+| 0 - 25 | Friendly |
+| 25 - 50 | Neutral |
+| 50 - 75 | Hostile |
+| 75 - 100 | Aggresive |
+
+# Aggrorange
+Range from Mob/NPC at which Aggro Level is used to check if Mob/NPC will attack or not (The higher the Aggro Level, the higher the chances are of being attacked within Aggro Range)
+
+# MeleeDamageType
+The type of melee damage a mob will use
+
+| Values | Description |
+| -------- | ------------- |
+| 1 | Crush |
+| 2 | Slash |
+| 3 | Thrust |
+
+# RespawnInterval
+How long it will be before the mob respawns
+# FactionID
+The [FactionID](https://github.com/Elarose/Trialwiki/wiki/faction) of the mob
+# BodyType
+The type of mob
+
+| Values | Description |
+| -------- | ------------- |
+| 0 | None |
+| 1 | Animal |
+| 2 | Demon |
+| 3 | Dragon |
+| 4 | Elemental |
+| 5 | Giant |
+| 6 | Humanoid |
+| 7 | Insect |
+| 8 | Magical |
+| 9 | Reptile |
+| 10 | Plant |
+| 11 | Undead |
+
+# HouseNumber
+TODO
+# Brain
+
+TODO
+| ClassType  | Description|
+| ------------- | ----------- |
+| DOL.AI.Brain.StandardMobBrain | ? |
+| DOL.AI.Brain.SocialBrain | ? |
+| DOL.AI.Brain.KeepGuardBrain | ? |
+| DOL.AI.Brain.HealerBrain | ? |
+| DOL.AI.Brain.GuardBrain | ? |
+| DOL.AI.Brain.DragonBrain | ? |
+| DOL.AI.Brain.CasterBrain | ? |
+| DOL.AI.Brain.BlankBrain | ? |
+| DOL.AI.Brain.AggressiveBrain | ? |
+
+# PathID
+The path of a mob. See [Path](https://github.com/Elarose/Trialwiki/wiki/path) [Pathpoints](https://github.com/Elarose/Trialwiki/wiki/pathpoints)
+# MaxDistance
+The maximum distance a mob will travel before returning to it's position
+
+# OwnerID
+Owner of a Pet Mob/NPC which shouldn’t be set by hand
+
+# RoamingRange
+The maximum radius a mob will roam from its spawn point
+
+# IsCloakHoodUp
+Is the mobs hood up or down
+
+| Value | Description|
+| ------------- | ----------- |
+| 0 | No |
+| 1 | Yes |
+
+# Gender
+Gender of mob
+
+| Value | Description|
+| ------------- | ----------- |
+| 0 | Male |
+| 1 | Female |
+
+# PackageID
+This is just a comment field
+
+# VisibleWeaponSlots TODO
+Values used to display which weapons the mob has out
+
+| Value | Description|
+| ------------- | ----------- |
+| 0 | None Loaded |
+| 1 | Nothing?? |
+| 2 | Ranged bow too??|
+| 16 | One Handed & Shield |
+| 31 | One Handed & Shield too? left sheath shield same side ghost mob |
+| 34 | Two Handed |
+| 51 | Ranged |
+| 240 | One Handed |
+| 243 | One Handed & Ranged |
+| 255 | No Weapon |
+
+# LastTimeRowUpdated
+The last time this database row was updated
+# Mob_ID
+A unique guid strind/id for the mob
 
 
 
