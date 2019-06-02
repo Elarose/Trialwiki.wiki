@@ -49,14 +49,15 @@
 
 
 # TemplateId
+A unique guid string/id for the template
 
 # TranslationId
 TODO
 # Name
-Mob name displayed in game which can be overridden by the name in the NPCTemplate but should be kept the same to prevent errors
+Mob name displayed in game
 # Suffix
-These fields are related to in game translation, here you can describe the language article to be used when something is written about your mob. Example, females mobs are “She”, wisps mobs are “It”, when mob name is beginning with a vowel you can switch between “a” and “an”, and there is a lot of these specificity in other languages...
-Unfortunately I have no clue how to use this field... Get in contact with Urza!
+These fields are related to in game translation, here you can describe the language article to be used when something is written about your mob. Example, females mobs are “She”, wisps mobs are “It”, when mob name is beginning with a vowel you can switch between “a” and “an”, and there is a lot of this specificity in other languages...
+Unfortunately, I have no clue how to use this field... Get in contact with Urza!
 
 # ClassType
 | ClassType  | Description|
@@ -180,14 +181,14 @@ Unfortunately I have no clue how to use this field... Get in contact with Urza!
 | DOL.GS.WeaponCraftingMaster | ? |
 
 # GuildName
-The guild name the npc is in.
+The guild name the NPC displays
 # ExamineArticle
-These fields are related to in game translation, here you can describe the language article to be used when something is written about your mob. Example, females mobs are “She”, wisps mobs are “It”, when mob name is beginning with a vowel you can switch between “a” and “an”, and there is a lot of these specificity in other languages...
-Unfortunately I have no clue how to use this field... Get in contact with Urza!
+These fields are related to in game translation, here you can describe the language article to be used when something is written about your mob. Example, females mobs are “She”, wisps mobs are “It”, when mob name is beginning with a vowel you can switch between “a” and “an”, and there is a lot of this specificity in other languages...
+Unfortunately, I have no clue how to use this field... Get in contact with Urza!
 
 # MessageArticle
-These fields are related to in game translation, here you can describe the language article to be used when something is written about your mob. Example, females mobs are “She”, wisps mobs are “It”, when mob name is beginning with a vowel you can switch between “a” and “an”, and there is a lot of these specificity in other languages...
-Unfortunately I have no clue how to use this field... Get in contact with Urza!
+These fields are related to in game translation, here you can describe the language article to be used when something is written about your mob. Example, females mobs are “She”, wisps mobs are “It”, when mob name is beginning with a vowel you can switch between “a” and “an”, and there is a lot of this specificity in other languages...
+Unfortunately, I have no clue how to use this field... Get in contact with Urza!
 
 # Model
 The ModelID of the mob which can be split for randomized appearances
@@ -234,11 +235,18 @@ The type of melee damage a mob will use
 | 3 | Thrust |
 
 # ParryChance
+The chance in percent from 1 - 100% the mob can parry
 # EvadeChance
+The chance in percent from 1 - 100% the mob can evade
 # BlockChance
+The chance in percent from 1 - 100% the mob can block
 # LeftHandSwingChance
+The chance in percent from 1 - 100% the mob can use the weapon in their left hand
 # Spells
-# Styles
+The [Spell](https://github.com/Elarose/Trialwiki/wiki/spell) table that describes the spells a mob or NPC can use. This is splittable
+
+# Styles 
+The [style](https://github.com/Elarose/Trialwiki/wiki/style) of the spell the mob or NPC uses. This is splittable
 
 # Strength
 How much strength stat the mob has, the base is 30
@@ -257,11 +265,12 @@ How much charisma stat the mob has, the base is 30
 # Empathy
 How much empathy stat the mob has, the base is 30
 # Abilities
-TODO
+String that lists the [Ability](https://github.com/Elarose/Trialwiki/wiki/ability) KeyName of the Mob/NPC piped with Ability level for example: “Intercept|1;CCImmunity|1” will give the Mob/NPC the listed abilities
+
 # Race
 The [Race](https://github.com/Elarose/Trialwiki/wiki/race) of the mob
 # AggroLevel
-Number representing Aggressiveness of the Mob/NPC, can be modified by Realm ownership and Faction relations
+A number representing Aggressiveness of the Mob/NPC can be modified by Realm ownership and Faction relations
 
 | Values | Description |
 | -------- | ------------- |
@@ -292,9 +301,9 @@ The type of mob
 | 11 | Undead |
 
 # MaxDistance
-The maximum distance a mob will travel before returning to it's position
+The maximum distance a mob will travel before returning to its position
 # TetherRange
-
+A range checked for pulling purposes
 # VisibleWeaponSlots TODO
 Values used to display which weapons the mob has out
 
@@ -312,13 +321,20 @@ Values used to display which weapons the mob has out
 | 255 | No Weapon |
 
 # ReplaceMobValues
+Used to tell the server whether to overwrite the [Mob](https://github.com/Elarose/Trialwiki/wiki/mob) values
+
+| Value | Description|
+| ------------- | ----------- |
+| 0 | Don't Overwrite |
+| 1 | Overwrite |
+
 # PackageID
 This is just a comment field
 
 # LastTimeRowUpdated
 The last time this database row was updated
 # NpcTemplate_ID
-A unique guid strind/id for the template
+A unique guid string/id for the template
 
 
 
