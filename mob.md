@@ -297,9 +297,8 @@ The type of mob
 
 # HouseNumber
 TODO
-# Brain
+# Brain TODO  
 
-TODO  
 | ClassType  | Description|
 | ------------- | ----------- |
 | DOL.AI.Brain.StandardMobBrain | ? |
