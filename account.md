@@ -1,4 +1,4 @@
-# This table contains player account information
+This table contains player account information
 
 
 | Field  |
